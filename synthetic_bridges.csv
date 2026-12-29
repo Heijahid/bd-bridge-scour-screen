@@ -1,0 +1,11 @@
+name,pier_width_a,pier_length_L,nose_shape,angle_deg,flow_depth_y1,velocity_V1,bed_condition,degradation_m,contraction_m,foundation_depth_m
+SYNTHETIC Bridge A (illustrative),1.8,9.0,round,10,6.0,2.8,medium_dunes,0.5,0.8,7.5
+SYNTHETIC Bridge B (illustrative),1.2,6.0,square,0,4.5,2.2,small_dunes,0.3,0.5,6.0
+SYNTHETIC Bridge C (illustrative),2.4,12.0,round,5,8.0,3.4,large_dunes,0.8,1.2,12.0
+SYNTHETIC Bridge D (illustrative),1.5,7.5,sharp,15,5.0,3.0,medium_dunes,0.6,0.9,6.5
+SYNTHETIC Bridge E (illustrative),1.0,1.0,circular,0,3.5,1.8,clear_water,0.2,0.4,5.0
+SYNTHETIC Bridge F (illustrative),2.0,10.0,round,20,7.0,3.2,large_dunes,1.0,1.5,9.0
+SYNTHETIC Bridge G (illustrative),1.6,8.0,square,8,5.5,2.5,medium_dunes,0.4,0.7,10.0
+SYNTHETIC Bridge H (illustrative),1.4,7.0,round,3,4.0,2.0,small_dunes,0.3,0.6,8.0
+SYNTHETIC Bridge I (illustrative),2.2,13.2,sharp,12,9.0,3.6,large_dunes,0.9,1.4,11.0
+SYNTHETIC Bridge J (illustrative),1.1,5.5,round,25,4.8,2.6,medium_dunes,0.5,0.8,5.5
